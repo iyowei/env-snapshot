@@ -1,10 +1,10 @@
 {
   "arch": "arm64",
   "cores": 18,
-  "disk_free_gb": 1398,
+  "disk_free_gb": 1397,
   "kernel": "27.2.0",
   "mem_gb": 36,
   "os": "27.2.1",
   "tz": "+08:00",
-  "uptime_h": 707
+  "uptime_h": 710
 }
