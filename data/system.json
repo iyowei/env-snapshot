@@ -1,7 +1,7 @@
 {
   "arch": "arm64",
   "cores": 18,
-  "disk_free_gb": 1162,
+  "disk_free_gb": 1163,
   "kernel": "27.2.0",
   "mem_gb": 36,
   "os": "27.2.1",
